@@ -525,53 +525,6 @@ export default function LandingPageClient({ isAdmin }: LandingPageClientProps) {
         </div>
       </section>
 
-      <section id="technology" className="mt-14 scroll-mt-28 bg-gray-900 py-24 sm:mt-20 sm:scroll-mt-32 sm:py-32">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <h2 className="text-center text-lg/8 font-semibold text-white">Powered by reliable cloud infrastructure</h2>
-          <div className="mx-auto mt-10 grid max-w-lg grid-cols-4 items-center gap-x-8 gap-y-10 sm:max-w-2xl sm:grid-cols-6 sm:gap-x-10 lg:mx-0 lg:max-w-none lg:grid-cols-5">
-            <img
-              alt="Appwrite"
-              src="/assets/images/appwriteLogo.jpg"
-              width={240}
-              height={92}
-              className="col-span-2 max-h-16 w-full object-contain sm:max-h-20 lg:col-span-1"
-            />
-
-            <img
-              alt="Resend"
-              src="/assets/images/resendLogo.png"
-              width={240}
-              height={92}
-              className="col-span-2 max-h-16 w-full object-contain sm:max-h-20 lg:col-span-1"
-            />
-
-            <img
-              alt="TypeScript"
-              src="/assets/images/typescriptLogo.png"
-              width={240}
-              height={92}
-              className="col-span-2 max-h-16 w-full object-contain sm:max-h-20 lg:col-span-1"
-            />
-
-            <img
-              alt="React"
-              src="/assets/images/reactLogo.png"
-              width={240}
-              height={92}
-              className="col-span-2 max-h-16 w-full object-contain sm:col-start-2 sm:max-h-20 lg:col-span-1"
-            />
-
-            <img
-              alt="Next.js"
-              src="/assets/images/nextjsLogo.png"
-              width={240}
-              height={92}
-              className="col-span-2 col-start-2 max-h-16 w-full object-contain sm:col-start-auto sm:max-h-20 lg:col-span-1"
-            />
-          </div>
-        </div>
-      </section>
-
       <main className="flex-1">
         <section className="isolate scroll-mt-28 bg-gray-900 px-6 py-20 lg:scroll-mt-32 lg:px-8">
           <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2">
